@@ -1,0 +1,6 @@
+dataset,source_url,licence,attribution_required,commercial_ok,download_date,notes
+FineWeb2 pcm_Latn,https://huggingface.co/datasets/HuggingFaceFW/fineweb-2,ODC-By 1.0,Yes,Yes (check underlying web pages),2026-12-22,Main pre-training web corpus (80.8% real Pidgin audit)
+UD Naija-NSC,https://github.com/UniversalDependencies/UD_Naija-NSC,CC-BY-SA 4.0,Yes,Yes (ShareAlike applies),2026-12-22,9242 spoken sentences / 140729 tokens; CoNLL-U format
+BBC Pidgin (Bytte-AI),https://huggingface.co/datasets/Bytte-AI/BBC_Igbo-Pidgin_Gold-Standard_NLP_Corpus,CC-BY-4.0,Yes,Yes,2026-12-22,Small annotated set (91 Pidgin snippets)
+NaijaSenti,https://github.com/hausanlp/NaijaSenti,CC-BY-4.0,Yes,Yes,2026-12-22,Twitter sentiment corpus (pcm)
+Translated EN->PCM Test,data/raw/translation_test_pidgin_cleaned_edited.csv,FLORES-200 / MT + hand post-edit,Check FLORES-200 licence,,2026-12-22,500 rows audited (97.0% none / 2.2% minor / 0.8% major)

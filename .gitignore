@@ -7,3 +7,6 @@ venv/
 *.pt
 *.pth
 *.bin
+data/raw/ud_naija_nsc/
+data/raw/naijasenti/
+data/raw/bbc_pidgin/
