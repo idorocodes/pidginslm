@@ -1,3 +1,0 @@
-# scripts
-
-Work in progress.
